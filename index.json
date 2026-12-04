@@ -1,0 +1,148 @@
+{
+ "version": 1,
+ "build": "20261203",
+ "generated": "2026-12-04T05:10:39Z",
+ "source": "Protomaps basemap",
+ "attribution": "© OpenStreetMap contributors",
+ "license": "ODbL-1.0",
+ "countries": [
+  {
+   "id": "ie",
+   "name": "Ireland"
+  },
+  {
+   "id": "pt",
+   "name": "Portugal"
+  }
+ ],
+ "areas": [
+  {
+   "id": "cork",
+   "name": "Cork",
+   "country": "ie",
+   "bbox": [
+    -10.28,
+    51.4,
+    -7.82,
+    52.4
+   ],
+   "minzoom": 0,
+   "maxzoom": 15,
+   "bytes": 70689558,
+   "sha256": "438e2d74d5b9b5dcba243d72fccd1b46149c190a2f4c44a4e7f91e30afb96cc3",
+   "file": "cork-20261203.pmtiles"
+  },
+  {
+   "id": "kerry",
+   "name": "Kerry",
+   "country": "ie",
+   "bbox": [
+    -10.7,
+    51.68,
+    -9.05,
+    52.62
+   ],
+   "minzoom": 0,
+   "maxzoom": 15,
+   "bytes": 29475521,
+   "sha256": "7ccd6180b9a030d08977d7557a4902a1dad64ab0be7afb3b07545b1b7bd292d1",
+   "file": "kerry-20261203.pmtiles"
+  },
+  {
+   "id": "limerick",
+   "name": "Limerick",
+   "country": "ie",
+   "bbox": [
+    -9.42,
+    52.28,
+    -8.1,
+    52.78
+   ],
+   "minzoom": 0,
+   "maxzoom": 15,
+   "bytes": 25490520,
+   "sha256": "1eecfcef9beee567ad841f62628729700ceac8fe169bcabc6f85cc84f52d3d64",
+   "file": "limerick-20261203.pmtiles"
+  },
+  {
+   "id": "clare",
+   "name": "Clare",
+   "country": "ie",
+   "bbox": [
+    -9.96,
+    52.53,
+    -8.27,
+    53.18
+   ],
+   "minzoom": 0,
+   "maxzoom": 15,
+   "bytes": 31865039,
+   "sha256": "f938df861cc1e203755f0a8168b6042c4b1600da5dc68fb90cf4f7618a100183",
+   "file": "clare-20261203.pmtiles"
+  },
+  {
+   "id": "tipperary",
+   "name": "Tipperary",
+   "country": "ie",
+   "bbox": [
+    -8.52,
+    52.19,
+    -7.33,
+    53.17
+   ],
+   "minzoom": 0,
+   "maxzoom": 15,
+   "bytes": 40245899,
+   "sha256": "390f92499ef48ff24c8df7f8e052dd964bc85aa65fedd1552d8ea968202ba4af",
+   "file": "tipperary-20261203.pmtiles"
+  },
+  {
+   "id": "waterford",
+   "name": "Waterford",
+   "country": "ie",
+   "bbox": [
+    -8.2,
+    51.92,
+    -6.92,
+    52.38
+   ],
+   "minzoom": 0,
+   "maxzoom": 15,
+   "bytes": 19056893,
+   "sha256": "c7570746d437f2919f429ca91bf94114b5a6ca01411451529c090c6032754b64",
+   "file": "waterford-20261203.pmtiles"
+  },
+  {
+   "id": "pt-lisboa",
+   "name": "Lisboa",
+   "country": "pt",
+   "bbox": [
+    -9.52,
+    38.65,
+    -8.76,
+    39.34
+   ],
+   "minzoom": 0,
+   "maxzoom": 15,
+   "bytes": 56657993,
+   "sha256": "0a2fce4ec3091e5f6a18f8a2e5969f942339359cb796a46550d20f69fe70ed2b",
+   "file": "pt-lisboa-20261203.pmtiles"
+  },
+  {
+   "id": "pt-porto",
+   "name": "Porto",
+   "country": "pt",
+   "bbox": [
+    -8.81,
+    40.98,
+    -7.86,
+    41.49
+   ],
+   "minzoom": 0,
+   "maxzoom": 15,
+   "bytes": 59956806,
+   "sha256": "bbaa7277a5a6ddf83de962ca4ab48f1f49523bfa7fd5e5a5e2cb56088575479a",
+   "file": "pt-porto-20261203.pmtiles"
+  }
+ ]
+}

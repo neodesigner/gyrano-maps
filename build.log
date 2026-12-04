@@ -1,0 +1,299 @@
+Build 20261203 from https://build.protomaps.com/20261203.pmtiles, maxzoom 15
+
+== Cork [-10.28, 51.4, -7.82, 52.4]
+2026/12/04 05:09:54 extract.go:401: fetching 8 dirs, 8 chunks, 7 requests
+2026/12/04 05:09:56 extract.go:441: Region tiles 44539, result tile entries 33833
+2026/12/04 05:09:56 extract.go:450: fetching 33833 tiles, 158 chunks, 39 requests
+fetching chunks   0% |                                   | ( 0 B/71 MB) [0s:0s]                                                                               fetching chunks   0% |                   | (72 B/71 MB, 447 B/s) [0s:45h59m14s]                                                                               fetching chunks   1% |                      | (762 kB/71 MB, 3.3 MB/s) [0s:21s]                                                                               fetching chunks  16% |████                        | (11/71 MB, 39 MB/s) [0s:1s]                                                                               fetching chunks  34% |█████████                   | (24/71 MB, 68 MB/s) [0s:0s]                                                                               fetching chunks  41% |███████████                 | (29/71 MB, 70 MB/s) [0s:0s]                                                                               fetching chunks  48% |█████████████               | (34/71 MB, 71 MB/s) [0s:0s]                                                                               fetching chunks  53% |██████████████              | (38/71 MB, 71 MB/s) [0s:0s]                                                                               fetching chunks  64% |█████████████████           | (45/71 MB, 71 MB/s) [0s:0s]                                                                               fetching chunks  72% |████████████████████        | (52/71 MB, 71 MB/s) [0s:0s]                                                                               fetching chunks  77% |█████████████████████       | (55/71 MB, 71 MB/s) [0s:0s]                                                                               fetching chunks  84% |███████████████████████     | (60/71 MB, 71 MB/s) [0s:0s]                                                                               fetching chunks  86% |████████████████████████    | (61/71 MB, 59 MB/s) [1s:0s]                                                                               fetching chunks  90% |█████████████████████████   | (64/71 MB, 59 MB/s) [1s:0s]                                                                               fetching chunks  92% |█████████████████████████   | (65/71 MB, 59 MB/s) [1s:0s]                                                                               fetching chunks  93% |██████████████████████████  | (66/71 MB, 59 MB/s) [1s:0s]                                                                               fetching chunks  94% |██████████████████████████  | (67/71 MB, 59 MB/s) [1s:0s]                                                                               fetching chunks  95% |██████████████████████████  | (67/71 MB, 59 MB/s) [1s:0s]                                                                               fetching chunks  96% |██████████████████████████  | (68/71 MB, 59 MB/s) [1s:0s]                                                                               fetching chunks  97% |███████████████████████████ | (69/71 MB, 44 MB/s) [1s:0s]                                                                               fetching chunks  98% |███████████████████████████ | (69/71 MB, 44 MB/s) [1s:0s]                                                                               fetching chunks  98% |███████████████████████████ | (70/71 MB, 44 MB/s) [1s:0s]                                                                               fetching chunks  98% |███████████████████████████ | (70/71 MB, 44 MB/s) [1s:0s]                                                                               fetching chunks  99% |███████████████████████████ | (70/71 MB, 44 MB/s) [1s:0s]                                                                               fetching chunks  99% |███████████████████████████ | (70/71 MB, 44 MB/s) [2s:0s]                                                                               fetching chunks  99% |███████████████████████████ | (70/71 MB, 34 MB/s) [2s:0s]                                                                               fetching chunks 100% |████████████████████████████| (71/71 MB, 32 MB/s)
+2026/12/04 05:09:59 extract.go:606: Completed in 4.562754325s with 4 download threads (7415.038684874647 tiles/s).
+2026/12/04 05:09:59 extract.go:611: Extract required 49 total requests.
+2026/12/04 05:09:59 extract.go:612: Extract transferred 74 MB (overfetch 0.05) for an archive size of 71 MB
+pmtiles spec version: 3
+tile type: mvt
+bounds: (long: -10.280000, lat: 51.400000) (long: -7.820000, lat: 52.400000)
+min zoom: 0
+max zoom: 15
+center: (long: -9.050000, lat: 51.900000)
+center zoom: 0
+addressed tiles count: 44539
+tile entries count: 33833
+tile contents count: 32776
+clustered: true
+internal compression: gzip
+tile compression: gzip
+planetiler:version 0.10.2
+description Basemap layers derived from OpenStreetMap and Natural Earth
+pgf:devanagari:version 1
+planetiler:buildtime 2026-03-28T14:41:39.524Z
+planetiler:githash 0e5588c4a6e8c29a270a33afe8df62027d889604
+type baselayer
+version 4.15.2
+vector_layers <object, use --metadata to view full JSON metadata>
+attribution <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap</a>
+name Protomaps Basemap
+pgf:devanagari:name NotoSansDevanagari-Regular
+planetiler:osm:osmosisreplicationseq 124677
+planetiler:osm:osmosisreplicationtime 2026-12-03T04:00:00Z
+planetiler:osm:osmosisreplicationurl https://planet.osm.org/replication/hour/
+cork-20261203.pmtiles: 70.7 MB
+
+== Kerry [-10.7, 51.68, -9.05, 52.62]
+2026/12/04 05:09:59 extract.go:401: fetching 11 dirs, 11 chunks, 9 requests
+2026/12/04 05:10:01 extract.go:441: Region tiles 28456, result tile entries 19151
+2026/12/04 05:10:01 extract.go:450: fetching 19151 tiles, 222 chunks, 74 requests
+fetching chunks   0% |                                   | ( 0 B/30 MB) [0s:0s]                                                                               fetching chunks   0% |                    | (4.2 kB/30 MB, 28 kB/s) [0s:18m16s]                                                                               fetching chunks  36% |██████████                  | (11/30 MB, 50 MB/s) [0s:0s]                                                                               fetching chunks  45% |████████████                | (14/30 MB, 31 MB/s) [0s:0s]                                                                               fetching chunks  49% |█████████████               | (14/30 MB, 23 MB/s) [0s:0s]                                                                               fetching chunks  59% |████████████████            | (18/30 MB, 23 MB/s) [0s:0s]                                                                               fetching chunks  64% |█████████████████           | (19/30 MB, 23 MB/s) [0s:0s]                                                                               fetching chunks  67% |██████████████████          | (20/30 MB, 23 MB/s) [0s:0s]                                                                               fetching chunks  74% |████████████████████        | (22/30 MB, 19 MB/s) [1s:0s]                                                                               fetching chunks  79% |██████████████████████      | (23/30 MB, 19 MB/s) [1s:0s]                                                                               fetching chunks  82% |██████████████████████      | (24/30 MB, 19 MB/s) [1s:0s]                                                                               fetching chunks  82% |██████████████████████      | (24/30 MB, 19 MB/s) [1s:0s]                                                                               fetching chunks  83% |███████████████████████     | (25/30 MB, 19 MB/s) [1s:0s]                                                                               fetching chunks  85% |███████████████████████     | (25/30 MB, 19 MB/s) [1s:0s]                                                                               fetching chunks  86% |████████████████████████    | (26/30 MB, 15 MB/s) [1s:0s]                                                                               fetching chunks  87% |████████████████████████    | (26/30 MB, 15 MB/s) [1s:0s]                                                                               fetching chunks  87% |████████████████████████    | (26/30 MB, 15 MB/s) [1s:0s]                                                                               fetching chunks  88% |████████████████████████    | (26/30 MB, 15 MB/s) [1s:0s]                                                                               fetching chunks  89% |████████████████████████    | (26/30 MB, 15 MB/s) [2s:0s]                                                                               fetching chunks  90% |█████████████████████████   | (27/30 MB, 15 MB/s) [2s:0s]                                                                               fetching chunks  91% |█████████████████████████   | (27/30 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  92% |█████████████████████████   | (27/30 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  92% |█████████████████████████   | (27/30 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  93% |██████████████████████████  | (27/30 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  93% |██████████████████████████  | (28/30 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  93% |██████████████████████████  | (28/30 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  94% |██████████████████████████  | (28/30 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  94% |█████████████████████████  | (28/30 MB, 9.7 MB/s) [2s:0s]                                                                               fetching chunks  95% |█████████████████████████  | (28/30 MB, 9.7 MB/s) [2s:0s]                                                                               fetching chunks  95% |█████████████████████████  | (28/30 MB, 9.7 MB/s) [2s:0s]                                                                               fetching chunks  96% |█████████████████████████  | (28/30 MB, 9.7 MB/s) [3s:0s]                                                                               fetching chunks  97% |██████████████████████████ | (29/30 MB, 8.4 MB/s) [3s:0s]                                                                               fetching chunks  98% |██████████████████████████ | (29/30 MB, 8.4 MB/s) [3s:0s]                                                                               fetching chunks  98% |██████████████████████████ | (29/30 MB, 8.4 MB/s) [3s:0s]                                                                               fetching chunks  98% |██████████████████████████ | (29/30 MB, 8.4 MB/s) [3s:0s]                                                                               fetching chunks  99% |██████████████████████████ | (29/30 MB, 8.4 MB/s) [3s:0s]                                                                               fetching chunks  99% |██████████████████████████ | (29/30 MB, 7.4 MB/s) [3s:0s]                                                                               fetching chunks 100% |███████████████████████████| (30/30 MB, 7.5 MB/s)
+2026/12/04 05:10:05 extract.go:606: Completed in 6.370782462s with 4 download threads (3006.067149204314 tiles/s).
+2026/12/04 05:10:05 extract.go:611: Extract required 86 total requests.
+2026/12/04 05:10:05 extract.go:612: Extract transferred 31 MB (overfetch 0.05) for an archive size of 29 MB
+pmtiles spec version: 3
+tile type: mvt
+bounds: (long: -10.700000, lat: 51.680000) (long: -9.050000, lat: 52.620000)
+min zoom: 0
+max zoom: 15
+center: (long: -9.875000, lat: 52.150000)
+center zoom: 0
+addressed tiles count: 28456
+tile entries count: 19151
+tile contents count: 18036
+clustered: true
+internal compression: gzip
+tile compression: gzip
+attribution <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap</a>
+pgf:devanagari:name NotoSansDevanagari-Regular
+pgf:devanagari:version 1
+planetiler:githash 0e5588c4a6e8c29a270a33afe8df62027d889604
+planetiler:version 0.10.2
+version 4.15.2
+vector_layers <object, use --metadata to view full JSON metadata>
+description Basemap layers derived from OpenStreetMap and Natural Earth
+name Protomaps Basemap
+planetiler:buildtime 2026-03-28T14:41:39.524Z
+planetiler:osm:osmosisreplicationseq 124677
+planetiler:osm:osmosisreplicationtime 2026-12-03T04:00:00Z
+planetiler:osm:osmosisreplicationurl https://planet.osm.org/replication/hour/
+type baselayer
+kerry-20261203.pmtiles: 29.5 MB
+
+== Limerick [-9.42, 52.28, -8.1, 52.78]
+2026/12/04 05:10:06 extract.go:401: fetching 11 dirs, 11 chunks, 9 requests
+2026/12/04 05:10:07 extract.go:441: Region tiles 12429, result tile entries 12403
+2026/12/04 05:10:07 extract.go:450: fetching 12403 tiles, 217 chunks, 56 requests
+fetching chunks   0% |                                   | ( 0 B/26 MB) [0s:0s]                                                                               fetching chunks   0% |                  | (872 B/26 MB, 5.2 kB/s) [0s:1h23m51s]                                                                               fetching chunks  36% |█████████                  | (9.3/26 MB, 26 MB/s) [0s:0s]                                                                               fetching chunks  40% |███████████                 | (10/26 MB, 23 MB/s) [0s:0s]                                                                               fetching chunks  51% |██████████████              | (13/26 MB, 25 MB/s) [0s:0s]                                                                               fetching chunks  54% |███████████████             | (14/26 MB, 25 MB/s) [0s:0s]                                                                               fetching chunks  57% |███████████████             | (15/26 MB, 25 MB/s) [0s:0s]                                                                               fetching chunks  61% |█████████████████           | (16/26 MB, 25 MB/s) [0s:0s]                                                                               fetching chunks  61% |█████████████████           | (16/26 MB, 25 MB/s) [0s:0s]                                                                               fetching chunks  64% |█████████████████           | (16/26 MB, 16 MB/s) [1s:0s]                                                                               fetching chunks  71% |███████████████████         | (18/26 MB, 16 MB/s) [1s:0s]                                                                               fetching chunks  71% |███████████████████         | (18/26 MB, 16 MB/s) [1s:0s]                                                                               fetching chunks  75% |█████████████████████       | (19/26 MB, 16 MB/s) [1s:0s]                                                                               fetching chunks  78% |█████████████████████       | (20/26 MB, 16 MB/s) [1s:0s]                                                                               fetching chunks  80% |██████████████████████      | (21/26 MB, 16 MB/s) [1s:0s]                                                                               fetching chunks  83% |███████████████████████     | (21/26 MB, 16 MB/s) [1s:0s]                                                                               fetching chunks  85% |███████████████████████     | (22/26 MB, 14 MB/s) [1s:0s]                                                                               fetching chunks  86% |████████████████████████    | (22/26 MB, 14 MB/s) [1s:0s]                                                                               fetching chunks  87% |████████████████████████    | (22/26 MB, 14 MB/s) [1s:0s]                                                                               fetching chunks  89% |████████████████████████    | (23/26 MB, 14 MB/s) [1s:0s]                                                                               fetching chunks  90% |█████████████████████████   | (23/26 MB, 14 MB/s) [1s:0s]                                                                               fetching chunks  92% |█████████████████████████   | (24/26 MB, 14 MB/s) [1s:0s]                                                                               fetching chunks  92% |█████████████████████████   | (24/26 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  93% |██████████████████████████  | (24/26 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  95% |██████████████████████████  | (24/26 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  95% |██████████████████████████  | (24/26 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  95% |██████████████████████████  | (24/26 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  96% |██████████████████████████  | (25/26 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  97% |██████████████████████████ | (25/26 MB, 9.6 MB/s) [2s:0s]                                                                               fetching chunks  98% |██████████████████████████ | (25/26 MB, 9.6 MB/s) [2s:0s]                                                                               fetching chunks  98% |██████████████████████████ | (25/26 MB, 9.6 MB/s) [2s:0s]                                                                               fetching chunks  99% |██████████████████████████ | (25/26 MB, 9.6 MB/s) [2s:0s]                                                                               fetching chunks 100% |███████████████████████████| (26/26 MB, 8.6 MB/s)
+2026/12/04 05:10:10 extract.go:606: Completed in 5.311979081s with 4 download threads (2334.9112845647546 tiles/s).
+2026/12/04 05:10:10 extract.go:611: Extract required 68 total requests.
+2026/12/04 05:10:10 extract.go:612: Extract transferred 27 MB (overfetch 0.05) for an archive size of 26 MB
+pmtiles spec version: 3
+tile type: mvt
+bounds: (long: -9.420000, lat: 52.280000) (long: -8.100000, lat: 52.780000)
+min zoom: 0
+max zoom: 15
+center: (long: -8.760000, lat: 52.530000)
+center zoom: 0
+addressed tiles count: 12429
+tile entries count: 12403
+tile contents count: 12330
+clustered: true
+internal compression: gzip
+tile compression: gzip
+planetiler:githash 0e5588c4a6e8c29a270a33afe8df62027d889604
+planetiler:osm:osmosisreplicationseq 124677
+planetiler:osm:osmosisreplicationtime 2026-12-03T04:00:00Z
+planetiler:version 0.10.2
+name Protomaps Basemap
+pgf:devanagari:name NotoSansDevanagari-Regular
+planetiler:buildtime 2026-03-28T14:41:39.524Z
+planetiler:osm:osmosisreplicationurl https://planet.osm.org/replication/hour/
+type baselayer
+version 4.15.2
+vector_layers <object, use --metadata to view full JSON metadata>
+attribution <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap</a>
+description Basemap layers derived from OpenStreetMap and Natural Earth
+pgf:devanagari:version 1
+limerick-20261203.pmtiles: 25.5 MB
+
+== Clare [-9.96, 52.53, -8.27, 53.18]
+2026/12/04 05:10:11 extract.go:401: fetching 8 dirs, 8 chunks, 7 requests
+2026/12/04 05:10:12 extract.go:441: Region tiles 20653, result tile entries 15802
+2026/12/04 05:10:12 extract.go:450: fetching 15802 tiles, 173 chunks, 64 requests
+fetching chunks   0% |                                   | ( 0 B/32 MB) [0s:0s]                                                                               fetching chunks   0% |                   | (70 B/32 MB, 428 B/s) [0s:21h40m46s]                                                                               fetching chunks  21% |█████                      | (6.8/32 MB, 30 MB/s) [0s:0s]                                                                               fetching chunks  34% |█████████                   | (11/32 MB, 38 MB/s) [0s:0s]                                                                               fetching chunks  43% |████████████                | (14/32 MB, 37 MB/s) [0s:0s]                                                                               fetching chunks  54% |███████████████             | (17/32 MB, 36 MB/s) [0s:0s]                                                                               fetching chunks  54% |███████████████             | (17/32 MB, 31 MB/s) [0s:0s]                                                                               fetching chunks  60% |████████████████            | (19/32 MB, 31 MB/s) [0s:0s]                                                                               fetching chunks  60% |████████████████            | (19/32 MB, 31 MB/s) [0s:0s]                                                                               fetching chunks  64% |█████████████████           | (20/32 MB, 31 MB/s) [0s:0s]                                                                               fetching chunks  64% |█████████████████           | (20/32 MB, 31 MB/s) [0s:0s]                                                                               fetching chunks  72% |████████████████████        | (23/32 MB, 31 MB/s) [1s:0s]                                                                               fetching chunks  77% |█████████████████████       | (24/32 MB, 22 MB/s) [1s:0s]                                                                               fetching chunks  78% |█████████████████████       | (25/32 MB, 22 MB/s) [1s:0s]                                                                               fetching chunks  82% |██████████████████████      | (26/32 MB, 22 MB/s) [1s:0s]                                                                               fetching chunks  83% |███████████████████████     | (27/32 MB, 22 MB/s) [1s:0s]                                                                               fetching chunks  86% |████████████████████████    | (28/32 MB, 22 MB/s) [1s:0s]                                                                               fetching chunks  87% |████████████████████████    | (28/32 MB, 22 MB/s) [1s:0s]                                                                               fetching chunks  89% |████████████████████████    | (28/32 MB, 17 MB/s) [1s:0s]                                                                               fetching chunks  90% |█████████████████████████   | (29/32 MB, 17 MB/s) [1s:0s]                                                                               fetching chunks  91% |█████████████████████████   | (29/32 MB, 17 MB/s) [1s:0s]                                                                               fetching chunks  91% |█████████████████████████   | (29/32 MB, 17 MB/s) [1s:0s]                                                                               fetching chunks  92% |█████████████████████████   | (29/32 MB, 17 MB/s) [1s:0s]                                                                               fetching chunks  93% |██████████████████████████  | (30/32 MB, 17 MB/s) [2s:0s]                                                                               fetching chunks  93% |██████████████████████████  | (30/32 MB, 17 MB/s) [2s:0s]                                                                               fetching chunks  94% |██████████████████████████  | (30/32 MB, 14 MB/s) [2s:0s]                                                                               fetching chunks  95% |██████████████████████████  | (30/32 MB, 14 MB/s) [2s:0s]                                                                               fetching chunks  96% |██████████████████████████  | (31/32 MB, 14 MB/s) [2s:0s]                                                                               fetching chunks  97% |███████████████████████████ | (31/32 MB, 14 MB/s) [2s:0s]                                                                               fetching chunks  97% |███████████████████████████ | (31/32 MB, 14 MB/s) [2s:0s]                                                                               fetching chunks  97% |███████████████████████████ | (31/32 MB, 14 MB/s) [2s:0s]                                                                               fetching chunks  98% |███████████████████████████ | (31/32 MB, 11 MB/s) [2s:0s]                                                                               fetching chunks  98% |███████████████████████████ | (31/32 MB, 11 MB/s) [2s:0s]                                                                               fetching chunks  99% |███████████████████████████ | (32/32 MB, 11 MB/s) [2s:0s]                                                                               fetching chunks  99% |███████████████████████████ | (32/32 MB, 11 MB/s) [3s:0s]                                                                               fetching chunks  99% |███████████████████████████ | (32/32 MB, 11 MB/s) [3s:0s]                                                                               fetching chunks  99% |███████████████████████████ | (32/32 MB, 11 MB/s) [3s:0s]                                                                               fetching chunks 100% |███████████████████████████| (32/32 MB, 9.7 MB/s)
+2026/12/04 05:10:16 extract.go:606: Completed in 5.206482423s with 4 download threads (3035.062568388171 tiles/s).
+2026/12/04 05:10:16 extract.go:611: Extract required 74 total requests.
+2026/12/04 05:10:16 extract.go:612: Extract transferred 33 MB (overfetch 0.05) for an archive size of 32 MB
+pmtiles spec version: 3
+tile type: mvt
+bounds: (long: -9.960000, lat: 52.530000) (long: -8.270000, lat: 53.180000)
+min zoom: 0
+max zoom: 15
+center: (long: -9.115000, lat: 52.855000)
+center zoom: 0
+addressed tiles count: 20653
+tile entries count: 15802
+tile contents count: 15354
+clustered: true
+internal compression: gzip
+tile compression: gzip
+description Basemap layers derived from OpenStreetMap and Natural Earth
+pgf:devanagari:name NotoSansDevanagari-Regular
+planetiler:osm:osmosisreplicationseq 124677
+planetiler:osm:osmosisreplicationtime 2026-12-03T04:00:00Z
+planetiler:osm:osmosisreplicationurl https://planet.osm.org/replication/hour/
+type baselayer
+name Protomaps Basemap
+pgf:devanagari:version 1
+planetiler:buildtime 2026-03-28T14:41:39.524Z
+planetiler:githash 0e5588c4a6e8c29a270a33afe8df62027d889604
+planetiler:version 0.10.2
+version 4.15.2
+vector_layers <object, use --metadata to view full JSON metadata>
+attribution <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap</a>
+clare-20261203.pmtiles: 31.9 MB
+
+== Tipperary [-8.52, 52.19, -7.33, 53.17]
+2026/12/04 05:10:16 extract.go:401: fetching 11 dirs, 11 chunks, 9 requests
+2026/12/04 05:10:18 extract.go:441: Region tiles 21639, result tile entries 21625
+2026/12/04 05:10:18 extract.go:450: fetching 21625 tiles, 227 chunks, 108 requests
+fetching chunks   0% |                                   | ( 0 B/40 MB) [0s:0s]                                                                               fetching chunks   0% |                     | (12 kB/40 MB, 63 kB/s) [0s:10m54s]                                                                               fetching chunks   7% |█                          | (3.0/40 MB, 12 MB/s) [0s:3s]                                                                               fetching chunks  16% |████                       | (6.6/40 MB, 20 MB/s) [0s:1s]                                                                               fetching chunks  29% |████████                    | (12/40 MB, 28 MB/s) [0s:1s]                                                                               fetching chunks  33% |█████████                   | (14/40 MB, 28 MB/s) [0s:0s]                                                                               fetching chunks  34% |█████████                   | (14/40 MB, 25 MB/s) [0s:1s]                                                                               fetching chunks  39% |██████████                  | (16/40 MB, 25 MB/s) [0s:0s]                                                                               fetching chunks  47% |█████████████               | (19/40 MB, 25 MB/s) [0s:0s]                                                                               fetching chunks  49% |█████████████               | (20/40 MB, 25 MB/s) [0s:0s]                                                                               fetching chunks  52% |██████████████              | (21/40 MB, 25 MB/s) [0s:0s]                                                                               fetching chunks  52% |██████████████              | (21/40 MB, 25 MB/s) [0s:0s]                                                                               fetching chunks  55% |███████████████             | (22/40 MB, 25 MB/s) [1s:0s]                                                                               fetching chunks  58% |████████████████            | (24/40 MB, 22 MB/s) [1s:0s]                                                                               fetching chunks  59% |████████████████            | (24/40 MB, 22 MB/s) [1s:0s]                                                                               fetching chunks  63% |█████████████████           | (26/40 MB, 22 MB/s) [1s:0s]                                                                               fetching chunks  64% |█████████████████           | (26/40 MB, 22 MB/s) [1s:0s]                                                                               fetching chunks  67% |██████████████████          | (27/40 MB, 22 MB/s) [1s:0s]                                                                               fetching chunks  72% |████████████████████        | (29/40 MB, 22 MB/s) [1s:0s]                                                                               fetching chunks  72% |████████████████████        | (29/40 MB, 18 MB/s) [1s:0s]                                                                               fetching chunks  74% |████████████████████        | (30/40 MB, 18 MB/s) [1s:0s]                                                                               fetching chunks  74% |████████████████████        | (30/40 MB, 18 MB/s) [1s:0s]                                                                               fetching chunks  75% |█████████████████████       | (30/40 MB, 18 MB/s) [1s:0s]                                                                               fetching chunks  76% |█████████████████████       | (31/40 MB, 18 MB/s) [2s:0s]                                                                               fetching chunks  77% |█████████████████████       | (31/40 MB, 18 MB/s) [2s:0s]                                                                               fetching chunks  78% |█████████████████████       | (32/40 MB, 14 MB/s) [2s:0s]                                                                               fetching chunks  79% |██████████████████████      | (32/40 MB, 14 MB/s) [2s:0s]                                                                               fetching chunks  81% |██████████████████████      | (33/40 MB, 14 MB/s) [2s:0s]                                                                               fetching chunks  81% |██████████████████████      | (33/40 MB, 14 MB/s) [2s:0s]                                                                               fetching chunks  82% |██████████████████████      | (33/40 MB, 14 MB/s) [2s:0s]                                                                               fetching chunks  83% |███████████████████████     | (34/40 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  84% |███████████████████████     | (34/40 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  84% |███████████████████████     | (34/40 MB, 12 MB/s) [2s:0s]                                                                               fetching chunks  85% |███████████████████████     | (34/40 MB, 12 MB/s) [3s:0s]                                                                               fetching chunks  86% |████████████████████████    | (35/40 MB, 12 MB/s) [3s:0s]                                                                               fetching chunks  86% |████████████████████████    | (35/40 MB, 11 MB/s) [3s:0s]                                                                               fetching chunks  87% |████████████████████████    | (35/40 MB, 11 MB/s) [3s:0s]                                                                               fetching chunks  87% |████████████████████████    | (35/40 MB, 11 MB/s) [3s:0s]                                                                               fetching chunks  88% |████████████████████████    | (36/40 MB, 11 MB/s) [3s:0s]                                                                               fetching chunks  88% |████████████████████████    | (36/40 MB, 11 MB/s) [3s:0s]                                                                               fetching chunks  89% |████████████████████████    | (36/40 MB, 11 MB/s) [3s:0s]                                                                               fetching chunks  90% |████████████████████████   | (36/40 MB, 9.5 MB/s) [3s:0s]                                                                               fetching chunks  90% |████████████████████████   | (36/40 MB, 9.5 MB/s) [3s:0s]                                                                               fetching chunks  90% |████████████████████████   | (36/40 MB, 9.5 MB/s) [4s:0s]                                                                               fetching chunks  90% |████████████████████████   | (37/40 MB, 9.5 MB/s) [4s:0s]                                                                               fetching chunks  91% |████████████████████████   | (37/40 MB, 9.5 MB/s) [4s:0s]                                                                               fetching chunks  92% |████████████████████████   | (37/40 MB, 9.5 MB/s) [4s:0s]                                                                               fetching chunks  92% |████████████████████████   | (37/40 MB, 8.6 MB/s) [4s:0s]                                                                               fetching chunks  92% |████████████████████████   | (37/40 MB, 8.6 MB/s) [4s:0s]                                                                               fetching chunks  93% |█████████████████████████  | (38/40 MB, 8.6 MB/s) [4s:0s]                                                                               fetching chunks  93% |█████████████████████████  | (38/40 MB, 7.7 MB/s) [4s:0s]                                                                               fetching chunks  94% |█████████████████████████  | (38/40 MB, 7.7 MB/s) [5s:0s]                                                                               fetching chunks  94% |█████████████████████████  | (38/40 MB, 7.7 MB/s) [5s:0s]                                                                               fetching chunks  95% |█████████████████████████  | (38/40 MB, 7.7 MB/s) [5s:0s]                                                                               fetching chunks  95% |█████████████████████████  | (38/40 MB, 7.7 MB/s) [5s:0s]                                                                               fetching chunks  96% |█████████████████████████  | (39/40 MB, 7.7 MB/s) [5s:0s]                                                                               fetching chunks  96% |█████████████████████████  | (39/40 MB, 7.2 MB/s) [5s:0s]                                                                               fetching chunks  96% |█████████████████████████  | (39/40 MB, 7.2 MB/s) [5s:0s]                                                                               fetching chunks  97% |██████████████████████████ | (39/40 MB, 7.2 MB/s) [5s:0s]                                                                               fetching chunks  97% |██████████████████████████ | (39/40 MB, 7.2 MB/s) [5s:0s]                                                                               fetching chunks  97% |██████████████████████████ | (39/40 MB, 7.2 MB/s) [5s:0s]                                                                               fetching chunks  98% |██████████████████████████ | (40/40 MB, 4.8 MB/s) [6s:0s]                                                                               fetching chunks  98% |██████████████████████████ | (40/40 MB, 4.8 MB/s) [6s:0s]                                                                               fetching chunks  98% |██████████████████████████ | (40/40 MB, 4.8 MB/s) [6s:0s]                                                                               fetching chunks  99% |██████████████████████████ | (40/40 MB, 4.8 MB/s) [6s:0s]                                                                               fetching chunks  99% |██████████████████████████ | (40/40 MB, 4.8 MB/s) [6s:0s]                                                                               fetching chunks  99% |██████████████████████████ | (40/40 MB, 3.1 MB/s) [6s:0s]                                                                               fetching chunks 100% |███████████████████████████| (40/40 MB, 6.1 MB/s)
+2026/12/04 05:10:25 extract.go:606: Completed in 9.376332241s with 4 download threads (2306.3389168408485 tiles/s).
+2026/12/04 05:10:25 extract.go:611: Extract required 120 total requests.
+2026/12/04 05:10:25 extract.go:612: Extract transferred 42 MB (overfetch 0.05) for an archive size of 40 MB
+pmtiles spec version: 3
+tile type: mvt
+bounds: (long: -8.520000, lat: 52.190000) (long: -7.330000, lat: 53.170000)
+min zoom: 0
+max zoom: 15
+center: (long: -7.925000, lat: 52.680000)
+center zoom: 0
+addressed tiles count: 21639
+tile entries count: 21625
+tile contents count: 21553
+clustered: true
+internal compression: gzip
+tile compression: gzip
+description Basemap layers derived from OpenStreetMap and Natural Earth
+planetiler:buildtime 2026-03-28T14:41:39.524Z
+planetiler:osm:osmosisreplicationseq 124677
+planetiler:version 0.10.2
+type baselayer
+vector_layers <object, use --metadata to view full JSON metadata>
+name Protomaps Basemap
+pgf:devanagari:name NotoSansDevanagari-Regular
+pgf:devanagari:version 1
+planetiler:githash 0e5588c4a6e8c29a270a33afe8df62027d889604
+planetiler:osm:osmosisreplicationtime 2026-12-03T04:00:00Z
+planetiler:osm:osmosisreplicationurl https://planet.osm.org/replication/hour/
+version 4.15.2
+attribution <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap</a>
+tipperary-20261203.pmtiles: 40.2 MB
+
+== Waterford [-8.2, 51.92, -6.92, 52.38]
+2026/12/04 05:10:26 extract.go:401: fetching 8 dirs, 8 chunks, 7 requests
+2026/12/04 05:10:27 extract.go:441: Region tiles 11021, result tile entries 8486
+2026/12/04 05:10:27 extract.go:450: fetching 8486 tiles, 177 chunks, 75 requests
+fetching chunks   0% |                                   | ( 0 B/19 MB) [0s:0s]                                                                               fetching chunks   0% |                    | (72 B/19 MB, 459 B/s) [0s:12h4m39s]                                                                               fetching chunks  18% |████                       | (3.5/19 MB, 16 MB/s) [0s:1s]                                                                               fetching chunks  36% |█████████                  | (6.9/19 MB, 19 MB/s) [0s:0s]                                                                               fetching chunks  39% |██████████                 | (7.5/19 MB, 18 MB/s) [0s:0s]                                                                               fetching chunks  51% |█████████████              | (9.7/19 MB, 18 MB/s) [0s:0s]                                                                               fetching chunks  51% |█████████████              | (9.7/19 MB, 18 MB/s) [0s:0s]                                                                               fetching chunks  61% |█████████████████           | (12/19 MB, 18 MB/s) [0s:0s]                                                                               fetching chunks  61% |█████████████████           | (12/19 MB, 18 MB/s) [0s:0s]                                                                               fetching chunks  67% |██████████████████          | (13/19 MB, 18 MB/s) [0s:0s]                                                                               fetching chunks  69% |███████████████████         | (13/19 MB, 18 MB/s) [1s:0s]                                                                               fetching chunks  71% |███████████████████         | (14/19 MB, 13 MB/s) [1s:0s]                                                                               fetching chunks  75% |█████████████████████       | (14/19 MB, 13 MB/s) [1s:0s]                                                                               fetching chunks  78% |█████████████████████       | (15/19 MB, 13 MB/s) [1s:0s]                                                                               fetching chunks  79% |██████████████████████      | (15/19 MB, 13 MB/s) [1s:0s]                                                                               fetching chunks  82% |██████████████████████     | (16/19 MB, 9.7 MB/s) [1s:0s]                                                                               fetching chunks  83% |██████████████████████     | (16/19 MB, 9.7 MB/s) [1s:0s]                                                                               fetching chunks  85% |██████████████████████     | (16/19 MB, 9.7 MB/s) [1s:0s]                                                                               fetching chunks  86% |███████████████████████    | (16/19 MB, 9.7 MB/s) [1s:0s]                                                                               fetching chunks  86% |███████████████████████    | (16/19 MB, 9.7 MB/s) [1s:0s]                                                                               fetching chunks  88% |███████████████████████    | (17/19 MB, 9.7 MB/s) [2s:0s]                                                                               fetching chunks  89% |████████████████████████   | (17/19 MB, 8.0 MB/s) [2s:0s]                                                                               fetching chunks  91% |████████████████████████   | (17/19 MB, 8.0 MB/s) [2s:0s]                                                                               fetching chunks  91% |████████████████████████   | (18/19 MB, 8.0 MB/s) [2s:0s]                                                                               fetching chunks  92% |████████████████████████   | (18/19 MB, 8.0 MB/s) [2s:0s]                                                                               fetching chunks  93% |█████████████████████████  | (18/19 MB, 8.0 MB/s) [2s:0s]                                                                               fetching chunks  94% |█████████████████████████  | (18/19 MB, 6.7 MB/s) [2s:0s]                                                                               fetching chunks  94% |█████████████████████████  | (18/19 MB, 6.7 MB/s) [2s:0s]                                                                               fetching chunks  96% |█████████████████████████  | (18/19 MB, 6.7 MB/s) [2s:0s]                                                                               fetching chunks  97% |██████████████████████████ | (18/19 MB, 5.8 MB/s) [3s:0s]                                                                               fetching chunks  97% |██████████████████████████ | (19/19 MB, 5.8 MB/s) [3s:0s]                                                                               fetching chunks  98% |██████████████████████████ | (19/19 MB, 5.8 MB/s) [3s:0s]                                                                               fetching chunks  98% |██████████████████████████ | (19/19 MB, 5.8 MB/s) [3s:0s]                                                                               fetching chunks  99% |██████████████████████████ | (19/19 MB, 5.8 MB/s) [3s:0s]                                                                               fetching chunks  99% |██████████████████████████ | (19/19 MB, 5.1 MB/s) [3s:0s]                                                                               fetching chunks  99% |██████████████████████████ | (19/19 MB, 5.1 MB/s) [3s:0s]                                                                               fetching chunks 100% |███████████████████████████| (19/19 MB, 4.8 MB/s)
+2026/12/04 05:10:31 extract.go:606: Completed in 5.839425803s with 4 download threads (1453.2250684402006 tiles/s).
+2026/12/04 05:10:31 extract.go:611: Extract required 85 total requests.
+2026/12/04 05:10:31 extract.go:612: Extract transferred 20 MB (overfetch 0.05) for an archive size of 19 MB
+pmtiles spec version: 3
+tile type: mvt
+bounds: (long: -8.200000, lat: 51.920000) (long: -6.920000, lat: 52.380000)
+min zoom: 0
+max zoom: 15
+center: (long: -7.560000, lat: 52.150000)
+center zoom: 0
+addressed tiles count: 11021
+tile entries count: 8486
+tile contents count: 8311
+clustered: true
+internal compression: gzip
+tile compression: gzip
+vector_layers <object, use --metadata to view full JSON metadata>
+name Protomaps Basemap
+pgf:devanagari:version 1
+planetiler:githash 0e5588c4a6e8c29a270a33afe8df62027d889604
+planetiler:osm:osmosisreplicationseq 124677
+planetiler:osm:osmosisreplicationtime 2026-12-03T04:00:00Z
+planetiler:osm:osmosisreplicationurl https://planet.osm.org/replication/hour/
+type baselayer
+attribution <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap</a>
+description Basemap layers derived from OpenStreetMap and Natural Earth
+pgf:devanagari:name NotoSansDevanagari-Regular
+planetiler:buildtime 2026-03-28T14:41:39.524Z
+planetiler:version 0.10.2
+version 4.15.2
+waterford-20261203.pmtiles: 19.1 MB
+
+== Lisboa [-9.52, 38.65, -8.76, 39.34]
+2026/12/04 05:10:31 extract.go:401: fetching 7 dirs, 7 chunks, 7 requests
+2026/12/04 05:10:33 extract.go:441: Region tiles 7821, result tile entries 6823
+2026/12/04 05:10:33 extract.go:450: fetching 6823 tiles, 142 chunks, 47 requests
+fetching chunks   0% |                                   | ( 0 B/57 MB) [0s:0s]                                                                               fetching chunks   0% |                   | (93 B/57 MB, 521 B/s) [0s:31h39m10s]                                                                               fetching chunks  17% |████                       | (9.8/57 MB, 40 MB/s) [0s:1s]                                                                               fetching chunks  38% |██████████                  | (22/57 MB, 71 MB/s) [0s:0s]                                                                               fetching chunks  43% |████████████                | (25/57 MB, 52 MB/s) [0s:0s]                                                                               fetching chunks  61% |█████████████████           | (35/57 MB, 55 MB/s) [0s:0s]                                                                               fetching chunks  65% |██████████████████          | (37/57 MB, 55 MB/s) [0s:0s]                                                                               fetching chunks  76% |█████████████████████       | (43/57 MB, 55 MB/s) [0s:0s]                                                                               fetching chunks  78% |█████████████████████       | (45/57 MB, 55 MB/s) [0s:0s]                                                                               fetching chunks  79% |██████████████████████      | (45/57 MB, 55 MB/s) [0s:0s]                                                                               fetching chunks  86% |████████████████████████    | (49/57 MB, 48 MB/s) [1s:0s]                                                                               fetching chunks  86% |████████████████████████    | (49/57 MB, 48 MB/s) [1s:0s]                                                                               fetching chunks  90% |█████████████████████████   | (51/57 MB, 48 MB/s) [1s:0s]                                                                               fetching chunks  90% |█████████████████████████   | (51/57 MB, 48 MB/s) [1s:0s]                                                                               fetching chunks  92% |█████████████████████████   | (52/57 MB, 48 MB/s) [1s:0s]                                                                               fetching chunks  92% |█████████████████████████   | (52/57 MB, 35 MB/s) [1s:0s]                                                                               fetching chunks  94% |██████████████████████████  | (54/57 MB, 35 MB/s) [1s:0s]                                                                               fetching chunks  95% |██████████████████████████  | (54/57 MB, 35 MB/s) [1s:0s]                                                                               fetching chunks  95% |██████████████████████████  | (54/57 MB, 35 MB/s) [1s:0s]                                                                               fetching chunks  96% |██████████████████████████  | (55/57 MB, 35 MB/s) [1s:0s]                                                                               fetching chunks  96% |██████████████████████████  | (55/57 MB, 27 MB/s) [2s:0s]                                                                               fetching chunks  97% |███████████████████████████ | (55/57 MB, 27 MB/s) [2s:0s]                                                                               fetching chunks  98% |███████████████████████████ | (56/57 MB, 27 MB/s) [2s:0s]                                                                               fetching chunks  99% |███████████████████████████ | (56/57 MB, 27 MB/s) [2s:0s]                                                                               fetching chunks  99% |███████████████████████████ | (56/57 MB, 27 MB/s) [2s:0s]                                                                               fetching chunks  99% |███████████████████████████ | (56/57 MB, 22 MB/s) [2s:0s]                                                                               fetching chunks 100% |████████████████████████████| (57/57 MB, 22 MB/s)
+2026/12/04 05:10:36 extract.go:606: Completed in 4.421852583s with 4 download threads (1543.0184105826256 tiles/s).
+2026/12/04 05:10:36 extract.go:611: Extract required 57 total requests.
+2026/12/04 05:10:36 extract.go:612: Extract transferred 59 MB (overfetch 0.05) for an archive size of 57 MB
+pmtiles spec version: 3
+tile type: mvt
+bounds: (long: -9.520000, lat: 38.650000) (long: -8.760000, lat: 39.340000)
+min zoom: 0
+max zoom: 15
+center: (long: -9.140000, lat: 38.995000)
+center zoom: 0
+addressed tiles count: 7821
+tile entries count: 6823
+tile contents count: 6642
+clustered: true
+internal compression: gzip
+tile compression: gzip
+planetiler:version 0.10.2
+type baselayer
+version 4.15.2
+attribution <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap</a>
+description Basemap layers derived from OpenStreetMap and Natural Earth
+name Protomaps Basemap
+pgf:devanagari:name NotoSansDevanagari-Regular
+pgf:devanagari:version 1
+planetiler:buildtime 2026-03-28T14:41:39.524Z
+planetiler:githash 0e5588c4a6e8c29a270a33afe8df62027d889604
+planetiler:osm:osmosisreplicationseq 124677
+vector_layers <object, use --metadata to view full JSON metadata>
+planetiler:osm:osmosisreplicationtime 2026-12-03T04:00:00Z
+planetiler:osm:osmosisreplicationurl https://planet.osm.org/replication/hour/
+pt-lisboa-20261203.pmtiles: 56.7 MB
+
+== Porto [-8.81, 40.98, -7.86, 41.49]
+2026/12/04 05:10:36 extract.go:401: fetching 8 dirs, 8 chunks, 7 requests
+2026/12/04 05:10:37 extract.go:441: Region tiles 7271, result tile entries 6718
+2026/12/04 05:10:37 extract.go:450: fetching 6718 tiles, 95 chunks, 30 requests
+fetching chunks   0% |                                   | ( 0 B/60 MB) [0s:0s]                                                                               fetching chunks   0% |                    | (93 B/60 MB, 574 B/s) [0s:30h18m3s]                                                                               fetching chunks   0% |                      | (380 kB/60 MB, 1.5 MB/s) [0s:38s]                                                                               fetching chunks  14% |███                        | (8.9/60 MB, 29 MB/s) [0s:1s]                                                                               fetching chunks  34% |█████████                   | (21/60 MB, 55 MB/s) [0s:0s]                                                                               fetching chunks  59% |████████████████            | (35/60 MB, 79 MB/s) [0s:0s]                                                                               fetching chunks  59% |████████████████            | (36/60 MB, 67 MB/s) [0s:0s]                                                                               fetching chunks  67% |██████████████████          | (40/60 MB, 67 MB/s) [0s:0s]                                                                               fetching chunks  73% |████████████████████        | (44/60 MB, 67 MB/s) [0s:0s]                                                                               fetching chunks  84% |███████████████████████     | (50/60 MB, 67 MB/s) [0s:0s]                                                                               fetching chunks  88% |████████████████████████    | (53/60 MB, 67 MB/s) [0s:0s]                                                                               fetching chunks  90% |█████████████████████████   | (54/60 MB, 67 MB/s) [1s:0s]                                                                               fetching chunks  91% |█████████████████████████   | (55/60 MB, 52 MB/s) [1s:0s]                                                                               fetching chunks  93% |██████████████████████████  | (56/60 MB, 52 MB/s) [1s:0s]                                                                               fetching chunks  96% |██████████████████████████  | (57/60 MB, 52 MB/s) [1s:0s]                                                                               fetching chunks  97% |███████████████████████████ | (58/60 MB, 52 MB/s) [1s:0s]                                                                               fetching chunks  97% |███████████████████████████ | (58/60 MB, 37 MB/s) [1s:0s]                                                                               fetching chunks  98% |███████████████████████████ | (59/60 MB, 37 MB/s) [1s:0s]                                                                               fetching chunks 100% |████████████████████████████| (60/60 MB, 33 MB/s)
+2026/12/04 05:10:39 extract.go:606: Completed in 3.685591993s with 4 download threads (1822.7736424516493 tiles/s).
+2026/12/04 05:10:39 extract.go:611: Extract required 40 total requests.
+2026/12/04 05:10:39 extract.go:612: Extract transferred 63 MB (overfetch 0.05) for an archive size of 60 MB
+pmtiles spec version: 3
+tile type: mvt
+bounds: (long: -8.810000, lat: 40.980000) (long: -7.860000, lat: 41.490000)
+min zoom: 0
+max zoom: 15
+center: (long: -8.335000, lat: 41.235000)
+center zoom: 0
+addressed tiles count: 7271
+tile entries count: 6718
+tile contents count: 6639
+clustered: true
+internal compression: gzip
+tile compression: gzip
+vector_layers <object, use --metadata to view full JSON metadata>
+attribution <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap</a>
+description Basemap layers derived from OpenStreetMap and Natural Earth
+pgf:devanagari:name NotoSansDevanagari-Regular
+planetiler:buildtime 2026-03-28T14:41:39.524Z
+planetiler:githash 0e5588c4a6e8c29a270a33afe8df62027d889604
+planetiler:version 0.10.2
+type baselayer
+name Protomaps Basemap
+pgf:devanagari:version 1
+planetiler:osm:osmosisreplicationseq 124677
+planetiler:osm:osmosisreplicationtime 2026-12-03T04:00:00Z
+planetiler:osm:osmosisreplicationurl https://planet.osm.org/replication/hour/
+version 4.15.2
+pt-porto-20261203.pmtiles: 60.0 MB
+
+index.json: 8 areas, 333 MB in all
